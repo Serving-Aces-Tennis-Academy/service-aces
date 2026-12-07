@@ -22,7 +22,7 @@ Stock photos saved for upcoming blog posts. Tommy's own photos come first. Use t
 | `clay-court-picking-up-ball.jpg` | US Open post, inside the article |
 | `racquet-and-balls-on-court.jpg` | First lesson post, inside the article |
 | `balls-on-racquet-clay.jpg` | Volley post, inside the article |
-| `court-shoes-racquet-ball.jpg` | Gift guide, inside the article (before Bigger gifts) |
+| `court-shoes-racquet-ball.jpg` | Gift guide, inside the article; header of "Stop Waiting at the Baseline" |
 | `three-racquets-by-net.jpg` | Gift guide, inside the article (before "What I'd skip") |
 | `../conditions.jpg` (Tommy's photo) | Volley post header |
 
