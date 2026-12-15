@@ -1,6 +1,6 @@
 # Junior lesson photos from Tommy
 
-Photos Tommy sent of one of his junior students hitting on the blue court. Saved here for future Tommy's Corner posts. None are on a page yet.
+Photos Tommy sent of one of his junior students hitting on the blue court. Saved here for future Tommy's Corner posts. 
 
 Before any of these goes live on a page, make sure the student's parent has said it's OK to use them on the public site. Don't put the student's name in alt text, captions, or file names.
 
@@ -22,4 +22,7 @@ Suggested alt text (edit to fit the post):
 
 ## Already in use
 
-None yet.
+| File | Where |
+|---|---|
+| `junior-forehand-follow-through.jpg` | Header of "How Often Should a Junior Tennis Player Practice?" (also its blog, homepage and sidebar cards) |
+| `junior-full-court-wide.jpg` | Inside "How Often Should a Junior Tennis Player Practice?" |
