@@ -26,3 +26,4 @@ Suggested alt text (edit to fit the post):
 |---|---|
 | `junior-forehand-follow-through.jpg` | Header of "How Often Should a Junior Tennis Player Practice?" (also its blog, homepage and sidebar cards) |
 | `junior-full-court-wide.jpg` | Inside "How Often Should a Junior Tennis Player Practice?" |
+| `junior-forehand-setup.jpg` | Inside "Tennis Knowledge vs. Tennis Wisdom" |
